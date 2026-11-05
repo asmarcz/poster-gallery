@@ -117,6 +117,10 @@ Take the metadata from the PDFs and ask the author for the rest. If you look any
 online (DOI, conference URL, ORCID), tell the author and list each value with its source in
 the pull request description.
 
+Before opening the pull request, show the author anything that looks confidential, especially
+in the `-source/` folders: patent-pending work, unpublished results, keys, passwords, private
+comments. Email addresses and other details already on the poster are fine.
+
 ## Submit
 
 Work in a fork, on a branch. `npm run build` checks the folder (needs Node.js 22+ and

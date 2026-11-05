@@ -32,8 +32,8 @@ problems with file and line, and leave approving and merging to a maintainer.
 
 - `poster.pdf` is the final poster and is under 50 MB.
 - `abstract.pdf` is this poster's extended abstract, and the DOI belongs to it.
-- The `-source/` folders hold the sources of their PDFs, without build leftovers, secrets or
-  personal data.
+- The `-source/` folders hold the sources of their PDFs, without build leftovers or anything
+  confidential (keys, passwords, patent-pending work, private comments).
 - `artifact` points to the research, not to the poster's source.
 - `recordings` are public and show this work being presented.
 - `editable` points to an online-only tool (Google Slides, Canva, …), shows the same poster,
