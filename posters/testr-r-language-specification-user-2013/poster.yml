@@ -1,0 +1,45 @@
+title: "testR: R Language Test Driven Specification"
+
+authors:
+  - name: Petr Maj
+    affiliation: Purdue University
+    orcid: 0000-0002-7441-8069
+  - name: Tomas Kalibera
+    affiliation: Purdue University
+  - name: Jan Vitek
+    affiliation: Purdue University
+    orcid: 0000-0003-4052-3458
+
+fields:
+  - CS/ACMCCS/SoftwareAndItsEngineering/SoftwareNotationsAndTools/ContextSpecificLanguages/ScriptingLanguages
+  - CS/ACMCCS/SoftwareAndItsEngineering/SoftwareCreationAndManagement/SoftwareVerificationAndValidation/SoftwareDefectAnalysis/SoftwareTestingAndDebugging
+  - CS/arXiv/cs.PL
+
+tags:
+  - R
+  - language specification
+  - test suites
+  - FastR
+
+conference:
+  name: useR! 2013
+  location: Albacete, Spain
+  url: https://user2013.r-project.org/
+
+year: 2013
+
+best_poster: true
+
+abstract: |
+  Every computer language that seeks widespread adoption needs a formal specification. For a
+  standardized language like JavaScript, a reference manual can be written once; for an
+  evolving, community-driven language like R, such a document is extremely time consuming to
+  create and bound to lag behind the latest language development.
+
+  testR takes a different approach: a growing suite of simple tests that cover the behavior of
+  the R language with all its features and corner cases. The tests are organized by language
+  feature and read like a manual, complete with code examples, and a small preprocessor with
+  generics keeps them concise. Besides documenting the language, the suite helps implementers
+  of alternative R virtual machines; the poster reports how GNU R, FastR and Renjin fare on it.
+
+artifact: https://github.com/allr/testr
