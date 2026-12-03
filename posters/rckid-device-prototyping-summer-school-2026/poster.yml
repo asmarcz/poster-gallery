@@ -1,0 +1,40 @@
+title: "RCKid: A Personal Handheld for Creative STEM Beyond the Classroom"
+
+authors:
+  - name: Petr Maj
+    affiliation: Czech Technical University in Prague
+    orcid: 0000-0002-7441-8069
+
+fields:
+  - CS/ACMCCS/SocialAndProfessionalTopics/ProfessionalTopics/ComputingEducation/K12Education
+  - CS/ACMCCS/SocialAndProfessionalTopics/ProfessionalTopics/ComputingEducation/InformalEducation
+  - CS/ACMCCS/ComputerSystemsOrganization/EmbeddedAndCyberPhysicalSystems/EmbeddedSystems/EmbeddedHardware
+  - CS/arXiv/cs.CY
+  - SocialSciences/SpringerEducation/EducationalTechnology
+
+tags:
+  - handheld console
+  - open hardware
+  - RP2350
+  - visual programming
+  - children
+
+conference:
+  name: pro2 Device Prototyping Summer School 2026
+  location: Lancaster, United Kingdom
+  url: https://www.lancaster.ac.uk/scc/about-us/news/lancaster-hosts-another-successful-summer-school-dedicated-to-the-prototyping-and-production-of-digital-devices
+
+year: 2026
+
+abstract: |
+  RCKid is an open-source handheld console designed to be the first piece of technology that
+  feels truly personal to a child: not a classroom kit, but a daily companion. It grows with
+  users from pre-literate asset editing through visual programming to text-based coding.
+  Cartridges make creations tangible and shareable, and extend the device both in software and
+  hardware.
+
+  The poster follows the hardware from the first RP2040 prototype in 2023 to the RP2350-based
+  pre-pilot in 2026, the ladder of on-device creation tools, and early observations from two
+  young beta testers: unprompted creation, social amplification and peer-driven learning.
+
+artifact: https://kid-do.org
