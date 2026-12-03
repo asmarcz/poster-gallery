@@ -1,0 +1,63 @@
+title: "DéjàVu: A Map of Code Duplicates on GitHub"
+
+authors:
+  - name: Crista Lopes
+    affiliation: University of California, Irvine
+    orcid: 0000-0003-0551-3908
+  - name: Pedro Martins
+    affiliation: University of California, Irvine
+  - name: Vaibhav Saini
+    affiliation: University of California, Irvine
+    orcid: 0000-0002-6107-9504
+  - name: Di Yang
+    affiliation: University of California, Irvine
+  - name: Hitesh Sajnani
+    affiliation: University of California, Irvine
+    orcid: 0009-0004-9973-6241
+  - name: Petr Maj
+    affiliation: Czech Technical University in Prague
+    orcid: 0000-0002-7441-8069
+  - name: Jakub Zitny
+    affiliation: Czech Technical University in Prague
+    orcid: 0000-0002-2698-8155
+  - name: Jan Vitek
+    affiliation: Northeastern University
+    orcid: 0000-0003-4052-3458
+
+fields:
+  - CS/ACMCCS/SoftwareAndItsEngineering/SoftwareNotationsAndTools/SoftwareLibrariesAndRepositories
+  - CS/ACMCCS/SoftwareAndItsEngineering/SoftwareCreationAndManagement/SoftwareDevelopmentTechniques/Reusability
+  - CS/ACMCCS/GeneralAndReference/CrossComputingToolsAndTechniques/EmpiricalStudies
+  - CS/arXiv/cs.SE
+
+tags:
+  - code clones
+  - GitHub
+  - mining software repositories
+  - Java
+  - C++
+  - Python
+  - JavaScript
+
+conference:
+  name: OOPSLA 2017
+  location: Vancouver, Canada
+  url: https://2017.splashcon.org/track/splash-2017-OOPSLA
+
+year: 2017
+
+abstract: |
+  If imitation is flattery, then the Internet is surprisingly full of praise. Specifically, the
+  code programmers check into large scale software repositories is riddled with duplicates. Our
+  paper involves the analysis of 4.5M non-fork projects on GitHub; 428M files in Java, C++,
+  Python, and JavaScript. We found only 85M unique files. In other words, 79% of GitHub consists
+  of duplicates. There is variability between languages. JavaScript has the highest rate, only
+  4% of the files are distinct. Java has the least, 60% of files are distinct.
+
+  All our data and results are available for download. Furthermore our entire pipeline, from
+  downloading the projects to producing the clone maps is entirely automated in the form of R
+  notebooks.
+
+paper: https://doi.org/10.1145/3133908
+doi: 10.1145/3133908
+artifact: https://github.com/PRL-PRG/dejavu-artifact
