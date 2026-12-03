@@ -32,6 +32,7 @@ for (const t of posters.flatMap((p) => p.tags ?? [])) tagCounts.set(t, (tagCount
 const tags = [...tagCounts].sort(([a], [b]) => a.localeCompare(b));
 const levels = Object.entries(thesisLevels).filter(([level]) => usedLevels.has(level as ThesisLevel));
 const withSrc = posters.filter((p) => p.src).length;
+const withBest = posters.filter((p) => p.best_poster).length;
 const withAbstract = posters.filter((p) => p.asset.abstract?.pdf).length;
 ---
 
@@ -108,7 +109,7 @@ const withAbstract = posters.filter((p) => p.asset.abstract?.pdf).length;
                 </select>
               </label>
             )}
-            {(levels.length > 0 || withSrc > 0) && (
+            {(levels.length > 0 || withSrc > 0 || withBest > 0) && (
               <label>
                 <span class="visually-hidden">Type</span>
                 <select name="type">
@@ -118,6 +119,7 @@ const withAbstract = posters.filter((p) => p.asset.abstract?.pdf).length;
                     <option value={level}>{label}</option>
                   ))}
                   {withSrc > 0 && <option value="src">Student Research Competition</option>}
+                  {withBest > 0 && <option value="best">Best poster award</option>}
                 </select>
               </label>
             )}
@@ -211,9 +213,15 @@ const withAbstract = posters.filter((p) => p.asset.abstract?.pdf).length;
           (!fieldId || d.fields!.split(" ").includes(fieldId)) &&
           (!venue || d.venue === venue) &&
           (!year || d.year === year) &&
-          // "thesis" is any thesis, "src" a competition entry, anything else a thesis level.
+          // "thesis" is any thesis, "src" a competition entry, "best" an award, anything else a thesis level.
           (!type ||
-            (type === "src" ? d.src === "1" : type === "thesis" ? d.thesis !== "" : d.thesis === type)) &&
+            (type === "src"
+              ? d.src === "1"
+              : type === "best"
+                ? d.best === "1"
+                : type === "thesis"
+                  ? d.thesis !== ""
+                  : d.thesis === type)) &&
           (!abstract || d.abstract === "1") &&
           (!tag || (JSON.parse(d.tags!) as string[]).includes(tag));
         card.hidden = !match;

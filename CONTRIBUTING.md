@@ -63,6 +63,8 @@ src:                         # student research competition; or just: src: true,
   category: graduate         # undergraduate or graduate, if the competition has categories
   result: first              # finalist, first, second or third
 
+best_poster: true            # won a best poster award
+
 abstract: |                  # short summary for the page
   First paragraph.
 

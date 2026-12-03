@@ -100,6 +100,7 @@ const poster = z.strictObject({
   year: z.int().min(1900).max(2100).optional(),
   thesis: thesis.optional(),
   src: src.optional(),
+  best_poster: z.literal(true, { error: "best_poster is either true or left out." }).optional(),
   abstract: z.string().min(1).optional(),
   paper: z.url().optional(),
   doi: z
