@@ -1,0 +1,56 @@
+title: "On the Impact of Programming Languages on Code Quality: A Reproduction Study"
+
+authors:
+  - name: Petr Maj
+    affiliation: Czech Technical University in Prague
+    orcid: 0000-0002-7441-8069
+  - name: Celeste Hollenbeck
+    affiliation: Northeastern University
+  - name: Emery Berger
+    affiliation: University of Massachusetts Amherst
+    orcid: 0000-0002-3222-3271
+  - name: Olga Vitek
+    affiliation: Northeastern University
+    orcid: 0000-0003-1728-1104
+  - name: Jan Vitek
+    affiliation: Northeastern University & Czech Technical University in Prague
+    orcid: 0000-0003-4052-3458
+
+fields:
+  - CS/ACMCCS/SoftwareAndItsEngineering/SoftwareCreationAndManagement/SoftwareVerificationAndValidation/SoftwareDefectAnalysis
+  - CS/ACMCCS/GeneralAndReference/CrossComputingToolsAndTechniques/EmpiricalStudies
+  - CS/arXiv/cs.SE
+  - CS/arXiv/cs.PL
+
+tags:
+  - reproducibility
+  - code quality
+  - GitHub
+  - mining software repositories
+  - multiple hypothesis testing
+
+conference:
+  name: SPLASH 2019
+  location: Athens, Greece
+  url: https://2019.splashcon.org/
+
+year: 2019
+
+abstract: |
+  "A Large Scale Study of Programming Languages and Code Quality on GitHub" (FSE'14) by Ray,
+  Posnett, Filkov and Devanbu asks whether some programming languages are more prone to bugs.
+  Using 800 GitHub projects in 17 languages and negative binomial regression, it associates C,
+  C++, Objective-C, JavaScript, PHP and Python with higher bug rates, and TypeScript, Ruby,
+  Clojure, Haskell and Scala with lower ones.
+
+  We repeat the study and reanalyze its data. The calculations for the main research question
+  can be repeated, but the original artifact lacked the code and data for the others. The
+  reanalysis uncovers data cleaning errors, erroneous language recognition, no control for
+  project size or code duplication, missing source data, uncontrolled bias, inaccurate
+  labelling of bug-fixing commits (36% false positives) and a reliance on p-values without
+  correcting for multiple hypothesis testing. Once these are accounted for, only a few
+  languages keep a statistically significant association with defects, and the effect is
+  exceedingly small.
+
+paper: https://doi.org/10.1145/3340571
+doi: 10.1145/3340571
